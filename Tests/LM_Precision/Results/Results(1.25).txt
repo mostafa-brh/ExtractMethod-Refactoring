@@ -1,0 +1,18 @@
+N = 39
+TP = 9, FP = 0, TN = 22, FN = 8
+Accuracy = 0.7949
+Recall = 0.5294
+Precision = 1.0000
+F1 = 0.6923
+
+False Positives (predicted Long but actually Not Long):
+
+False Negatives (predicted Not Long but actually Long):
+  SourceCodeParser | updateLabelLinks
+  SourceCodeParser | parseMethodSignature
+  SourceCodeParser | parseMethodAttributes
+  Scanner | delComment
+  JavaClassDumpper | dumpConstantPool
+  JavaClassParser | readConstantPool
+  Util | methodParameterToString
+  SourceCodeParser | parseLocalVariableTable

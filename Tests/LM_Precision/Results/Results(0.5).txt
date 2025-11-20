@@ -1,0 +1,13 @@
+N = 39
+TP = 15, FP = 1, TN = 21, FN = 2
+Accuracy = 0.9231
+Recall = 0.8824
+Precision = 0.9375
+F1 = 0.9091
+
+False Positives (predicted Long but actually Not Long):
+  SourceCodeBuilder | calculateReferences
+
+False Negatives (predicted Not Long but actually Long):
+  SourceCodeParser | parseMethodAttributes
+  Scanner | delComment

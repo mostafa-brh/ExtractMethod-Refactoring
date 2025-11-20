@@ -1,0 +1,21 @@
+1- run "python main.py"
+
+########################################################
+
+1- SET Project Location and CSV (Reference)
+2- run "python longMethodValidation.py"
+
+Results :
+How many of the long Methods reference have been present in the csv file, are in the output of our code?
+
+
+########################################################
+
+1- SET Project Location and CSV and Predictions TXT (Reference) 
+2- run "python predictionValidation.py"
+
+Results :
+Accuracy, Recall, Precision, F1
+
+False Positives
+False Negatives

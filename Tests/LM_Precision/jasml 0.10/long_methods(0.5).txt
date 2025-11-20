@@ -1,0 +1,102 @@
+✅ Total long methods detected: 20
+
+1.
+Method : readConstantPool
+Class : JavaClassParser
+Score : 0.5912
+
+2.
+Method : dumpConstantPool
+Class : JavaClassDumpper
+Score : 0.6256
+
+3.
+Method : updateLabelLinks
+Class : SourceCodeParser
+Score : 0.7101
+
+4.
+Method : parseMethodSignature
+Class : SourceCodeParser
+Score : 0.7399
+
+5.
+Method : parseViewableString
+Class : Util
+Score : 0.7793
+
+6.
+Method : parseLocalVariableTable
+Class : SourceCodeParser
+Score : 0.9487
+
+7.
+Method : processArgs
+Class : jasml
+Score : 0.9644
+
+8.
+Method : methodParameterToString
+Class : Util
+Score : 1.0395
+
+9.
+Method : parseExceptionTable
+Class : SourceCodeParser
+Score : 1.0401
+
+10.
+Method : calculateReferences
+Class : SourceCodeBuilder
+Score : 1.2380
+
+11.
+Method : dumpAttribute
+Class : JavaClassDumpper
+Score : 1.2619
+
+12.
+Method : parseField
+Class : SourceCodeParser
+Score : 1.2886
+
+13.
+Method : nextToken
+Class : Scanner
+Score : 1.3586
+
+14.
+Method : parseOpcodes
+Class : JavaClassParser
+Score : 1.3748
+
+15.
+Method : toString
+Class : SourceCodeBuilder
+Score : 1.3826
+
+16.
+Method : parseInnerClasses
+Class : SourceCodeParser
+Score : 1.3838
+
+17.
+Method : readAttribute
+Class : JavaClassParser
+Score : 1.4102
+
+18.
+Method : parseMethodInstructions
+Class : SourceCodeParser
+Score : 1.4574
+
+19.
+Method : processOpcode
+Class : OpcodeLoader
+Score : 1.4846
+
+20.
+Method : toViewableString
+Class : Util
+Score : 1.5000
+
